@@ -3,6 +3,8 @@
 import { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import BrandHeader from "@/components/BrandHeader";
+import OfficeMap from "@/components/OfficeMap";
+import { getFacility } from "@/lib/facilities";
 import TimeSlotChooser from "@/components/TimeSlotChooser";
 import ProposeTimeForm from "@/components/ProposeTimeForm";
 import { STRUCTURED_GROUP_VISITOR_TYPE } from "@/lib/visitorTypes";
@@ -148,6 +150,7 @@ function CheckinInner() {
         <p className="helper-text">
           When you arrive, open this same link again and tap "I'm here" to check in.
         </p>
+        <OfficeMap location={getFacility(visitor?.facility).location} />
       </div>
     );
   }
