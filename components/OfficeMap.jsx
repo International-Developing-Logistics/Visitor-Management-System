@@ -14,6 +14,11 @@ export default function OfficeMap({ location }) {
       <p className="helper-text" style={{ marginTop: 0, marginBottom: 10 }}>
         {location.name}
       </p>
+      {location.note && (
+        <p className="helper-text" style={{ marginTop: -4, marginBottom: 10 }}>
+          {location.note}
+        </p>
+      )}
       <div
         style={{
           position: "relative",
