@@ -6,6 +6,7 @@ import VisitorDetailsForm from "@/components/VisitorDetailsForm";
 import ProposeTimeForm from "@/components/ProposeTimeForm";
 import BrandHeader from "@/components/BrandHeader";
 import HyperlinkCopier from "@/components/HyperlinkCopier";
+import OfficeMap from "@/components/OfficeMap";
 import { OTHER_VISITOR_TYPE } from "@/lib/visitorTypes";
 import { VISITOR_AGREEMENT_TEXT } from "@/lib/agreementText";
 
@@ -127,6 +128,7 @@ export default function PreregisterOpenForm({ facility }) {
               </p>
             </div>
             <HyperlinkCopier url={checkinUrl} defaultText="My check-in link" />
+            <OfficeMap location={facility.location} />
           </div>
         )}
       </div>
